@@ -25,6 +25,8 @@ Default Trigger: **X**
 | **Control Width** | | **X** | | | X | |
 | **Layout Direction** | **X** | | | | | X |
 | **Scale** | **X** | X | | | | |
+| **Window Height** | | **X** | | X | | |
+| **Window Width** | | **X** | | X | | |
 
 ***
 
