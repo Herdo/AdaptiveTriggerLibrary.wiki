@@ -38,3 +38,5 @@
 - Layout Direction Trigger
 - Orientation Trigger
 - Scale Trigger
+- Window Height Trigger
+- Window Width Trigger
