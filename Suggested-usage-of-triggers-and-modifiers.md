@@ -10,6 +10,12 @@ Default Trigger: **X**
 
 | Trigger    | Equal To | Greater Than Equal To | Greater Than | Less Than Equal To | Less Than | Not Equal To |
 |:---------- |:--------:|:---------------------:|:------------:|:------------------:|:---------:|:------------:|
+| **Altitude** | | **X** | X | X | X | |
+| **Date Time** | | **X** | | X | | |
+| **Day of Week** | **X** | | | | | X |
+| **Latitude** | | **X** | | X | | |
+| **Longitude** | | **X** | | X | | |
+| **Time** | | **X** | | X | | |
 | **Network Authentication Type** | **X** | | | | | X |
 | **Network Encryption Type** | **X** | | | | | X |
 | **Signal Stength** | **X** | X | X | X | X | |
