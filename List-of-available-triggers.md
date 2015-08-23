@@ -1,5 +1,13 @@
 > **This list contains all triggers available in the current release.**
 
+#### Awareness Triggers
+- Altitude Trigger
+- Date Time Trigger
+- Day of Week Trigger
+- Latitude Trigger
+- Longitude Trigger
+- Time Trigger
+
 #### Connectivity Triggers
 - Approaching Data Limit Trigger
 - Is Roaming Data Trigger
